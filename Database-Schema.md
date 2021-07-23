@@ -23,5 +23,5 @@
 | `updated_at`    | datetime  | not null                  |
 
 * `user_id` references users
-* `dispensary_id` references chirps
+* `dispensary_id` references dispensaries
 * index on `[:dispensary_id, :user_id], unique: true`

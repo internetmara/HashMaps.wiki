@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | **column name**     | **data type** | **details**                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Dispensaries`
+## `dispensaries`
 | **column name**   | **data type** | **details**                   |
 |---------------|-----------|---------------------------|
 | `id`            | integer   | not null, primary key     |
@@ -25,7 +25,7 @@
 
 * index on `[:name], unique: true`
 
-## `Cart`
+## `cart`
 | **column name** | **data type** | **details**                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
@@ -38,7 +38,7 @@
 * `dispensary_id` references `dispensaries`
 * `product_id` references `products`
 
-## `Products`
+## `products`
 | **column name** | **data type** | **details**               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |

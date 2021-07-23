@@ -19,6 +19,7 @@
 | `id`            | integer   | not null, primary key     |
 | `name`      | string    | not null, indexed, unique |
 | `address` | string   | not null, indexed, unique |
+| `type` | string   | not null |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
@@ -28,9 +29,14 @@
 | **column name** | **data type** | **details**                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
-| `user_id`     | integer   | not null, indexed, unique |
+| `user_id`     | integer   | not null, unique |
+| `dispensary_id`     | integer   | not null, unique |
+| `product_id`     | integer   | not null, unique |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
+
+`dispensary_id` references `dispensaries`
+`product_id` references `products`
 
 ## `Products`
 | **column name** | **data type** | **details**               |

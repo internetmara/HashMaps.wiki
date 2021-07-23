@@ -15,7 +15,7 @@ HashMaps, a Weedmaps clone, is an application that allows users to find medical 
 * User's Order history
 * User is able to checkout and "purchase" the products
 ## 4. Dispensaries (1 day):
-* Users can search products by category
+* Dispensary have a show page with their info (name, location, contact info, products, etc.)
 ## 5. Product listings (1 day):
 * Name
 * Brand
@@ -24,6 +24,8 @@ HashMaps, a Weedmaps clone, is an application that allows users to find medical 
 * Type
 * Quantity
 ## 6. Map (2 days):
+* A standalone map where you can see all of the dispensaries within a visible map area
 * Users can see the location of dispensaries
 * Users can select a dispensary to look at the available products
 ## 7. Production README (0.5 days)
+## 8. Users can search/sort products by category (bonus)

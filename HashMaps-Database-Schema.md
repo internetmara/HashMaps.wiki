@@ -12,7 +12,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* has one `cart`
+* has one `order`
 
 ## `dispensaries`
 | **column name**   | **data type** | **details**                   |
@@ -27,13 +27,15 @@
 * index on `name, unique: true`
 * has many `products`
 
-## `cart`
+## `orders`
 | **column name** | **data type** | **details**                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `user_id`     | integer   | not null, unique |
 | `dispensary_id`     | integer   | not null, unique, foreign key |
 | `product_id`     | integer   | not null, unique, foreign key |
+| `purchase_num`     | string   | unique|
+| `quantity`     | integer   | not null |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 

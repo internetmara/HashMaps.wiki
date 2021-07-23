@@ -32,3 +32,17 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
+## `Products`
+| **column name** | **data type** | **details**               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `name`        | string    | not null              |
+| `brand`       | string    | not null              |
+| `price`       | integer   | not null              |
+| `strain`      | string    | not null              |
+| `category`    | string    | not null              |
+| `quantity`    | string    | not null              |
+| `type`        | string    | not null              |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+

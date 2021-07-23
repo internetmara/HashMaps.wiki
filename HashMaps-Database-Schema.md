@@ -23,15 +23,15 @@
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
-* index on `[:name], unique: true`
+* index on `:name, unique: true`
 
 ## `cart`
 | **column name** | **data type** | **details**                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
 | `user_id`     | integer   | not null, unique |
-| `dispensary_id`     | integer   | not null, unique |
-| `product_id`     | integer   | not null, unique |
+| `dispensary_id`     | integer   | not null, unique, foreign key |
+| `product_id`     | integer   | not null, unique, foreign key |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
@@ -42,8 +42,8 @@
 | **column name** | **data type** | **details**               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `name`        | string    | not null              |
-| `brand`       | string    | not null              |
+| `name`        | string    | not null, indexed             |
+| `brand`       | string    | not null, indexed              |
 | `price`       | integer   | not null              |
 | `strain`      | string    | not null              |
 | `category`    | string    | not null              |
@@ -52,3 +52,4 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+* index on `[:name, :brand]`

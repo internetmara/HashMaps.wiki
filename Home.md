@@ -1,4 +1,4 @@
-Welcome to the FullStack wiki!
+Welcome to the HashMaps wiki - a clone of Weedmaps!
 
 
 * [MVP List](https://github.com/internetmara/FullStack/wiki/MVP-List)

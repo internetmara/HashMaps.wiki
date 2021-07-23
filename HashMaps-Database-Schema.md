@@ -12,7 +12,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* has one cart
+* has one `cart`
 
 ## `dispensaries`
 | **column name**   | **data type** | **details**                   |
@@ -25,7 +25,7 @@
 | `updated_at`    | datetime  | not null                  |
 
 * index on `name, unique: true`
-* has many products
+* has many `products`
 
 ## `cart`
 | **column name** | **data type** | **details**                   |
@@ -40,7 +40,7 @@
 * `user_id` references `users`
 * `dispensary_id` references `dispensaries`
 * `product_id` references `products`
-* belongs to user
+* belongs to `user`
 
 ## `products`
 | **column name** | **data type** | **details**               |
@@ -57,6 +57,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-* `dispensary_id` references dispensaries
+* `dispensary_id` references `dispensaries`
 * index on `name`
 * index on `brand`

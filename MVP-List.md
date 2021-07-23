@@ -1,4 +1,4 @@
-HashMaps, a Weedmaps clone, is an application that allows users to find medical & recreational marijuana dispensaries, brands, deliveries, deals & doctors near them.
+HashMaps, a Weedmaps clone, is an application that allows users to find medical & recreational marijuana dispensaries, brands, and products near them.
 
 ## 1. Hosting on Heroku
 ## 2. New account creation, login, and guest/demo login (2 days):

@@ -8,7 +8,7 @@ HashMaps, a Weedmaps clone, is an application that allows users to find medical 
 > * User's Order history
 > * User's Favorites (bonus)
 > * User's Recently viewed (bonus)
-> * User's Reviews (bonus
+> * User's Reviews (bonus)
 3. Shopping carts (2 Days):
 > * Users can add/remove products to their cart from one dispensary
 > * Users can see the total pricing

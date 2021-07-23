@@ -35,8 +35,8 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
-`dispensary_id` references `dispensaries`
-`product_id` references `products`
+* `dispensary_id` references `dispensaries`
+* `product_id` references `products`
 
 ## `Products`
 | **column name** | **data type** | **details**               |

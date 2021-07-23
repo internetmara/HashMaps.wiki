@@ -23,7 +23,7 @@
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
-* index on `:name, unique: true`
+* index on `name, unique: true`
 
 ## `cart`
 | **column name** | **data type** | **details**                   |
@@ -35,6 +35,7 @@
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |
 
+* `user_id` references `users`
 * `dispensary_id` references `dispensaries`
 * `product_id` references `products`
 
@@ -52,4 +53,5 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-* index on `[:name, :brand]`
+* index on `name`
+* index on `brand`

@@ -12,7 +12,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* has one `order`
+* has many `orders`
 
 ## `dispensaries`
 | **column name**   | **data type** | **details**                   |

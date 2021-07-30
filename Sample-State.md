@@ -24,18 +24,6 @@
 
       },
     },
-    users: {
-      11: {
-        id: 11,
-        username: "420goblincore", 
-        email: "blaséit@hotmail.com"
-      },
-      25: {
-        id: 25,
-        username: "alaskan_thunder_truck",
-        email: "jazzlettuce@aol.com"
-      }
-    },
     orders: {
       1: {
         id: 1,
@@ -47,7 +35,7 @@
       },
     2: {
         id: 2,
-        userId: 25,
+        userId: 11,
         dispensaryId: 2,
         productId: 2,
         purchaseNum: "NRTNLT510",
@@ -97,5 +85,10 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 
+        id: 11,
+        username: "420goblincore", 
+        email: "blaséit@hotmail.com"
+      },
+    },
 }

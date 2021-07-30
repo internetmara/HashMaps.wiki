@@ -52,10 +52,8 @@
 | `name`        | string    | not null, indexed             |
 | `brand`       | string    | not null, indexed              |
 | `price`       | float   | not null              |
-| `strain`      | string    | not null              |
 | `category`    | string    | not null              |
-| `quantity`    | string    | not null              |
-| `type`        | string    | not null              |
+| `size`    | string    | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 

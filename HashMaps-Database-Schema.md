@@ -51,7 +51,7 @@
 | `dispensary_id`  | integer   | not null, unique, foreign key |
 | `name`        | string    | not null, indexed             |
 | `brand`       | string    | not null, indexed              |
-| `price`       | integer   | not null              |
+| `price`       | float   | not null              |
 | `strain`      | string    | not null              |
 | `category`    | string    | not null              |
 | `quantity`    | string    | not null              |

@@ -13,14 +13,14 @@
         id: 2,
         name: "Harborside Oakland",
         address: "1840 Embarcadero, Oakland, CA 94606",
-        type: "Medical & Recreational"
+        type: ["Medical", "Recreational"]
 
       },
       3: {
         id: 3,
         name: "Cookies Oakland",
         address: "1776 Broadway, Oakland, CA 94612",
-        type: "Medical & Recreational"
+        type: ["Medical", "Recreational"]
 
       },
     },
@@ -39,25 +39,25 @@
     orders: {
       1: {
         id: 1,
-        user_id: 11,
-        dispensary_id: 1,
-        product_id: 1,
-        purchase_num: "ABXGSC710",
+        userId: 11,
+        dispensaryId: 1,
+        productId: 1,
+        purchaseNum: "ABXGSC710",
         quantity: 1
       },
     2: {
         id: 2,
-        user_id: 25,
-        dispensary_id: 2,
-        product_id: 2,
-        purchase_num: "NRTNLT510",
+        userId: 25,
+        dispensaryId: 2,
+        productId: 2,
+        purchaseNum: "NRTNLT510",
         quantity: 2
       }
     },
     products: {
       1: {
         id: 1,
-        dispensary_id: 1,
+        dispensaryId: 1,
         name: "Half Ounce Jar Ice Cream Cake",
         brand: "Humboldt's Finest",
         price: 120.00,
@@ -68,7 +68,7 @@
       },
     2: {
         id: 2,
-        dispensary_id: 1,
+        dispensaryId: 1,
         name: "Sour Watermelon Fruit Chews - 100 mg THC",
         brand: "Smokiez Edibles",
         price: 16.00,
@@ -79,7 +79,7 @@
       },
     3: {
         id: 3,
-        dispensary_id: 2,
+        dispensaryId: 2,
         name: "Sauce - Gelato 41",
         brand: "Alien Labs",
         price: 50.00,

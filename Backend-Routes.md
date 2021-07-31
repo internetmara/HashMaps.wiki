@@ -3,19 +3,21 @@
 
 ## API Endpoints
 
-### `Users`
-* `POST /api/users` -signs up a new user/ returns information
+### `users`
+* `POST /api/users` - signs up a new user/ returns information
 * `GET /api/user/:id` - returns the user's information 
 * `PATCH /api/users/:id` - edits a user's information
 
-### `Session`
-* `POST /api/session` -logging in user, returns the current user 
-* `DELETE /api/session` -signing out a user
+### `session`
+* `POST /api/session` - logging in user, returns the current user 
+* `DELETE /api/session` - signing out a user
 
-### `Dispensaries`
+### `dispensaries`
 * `GET /api/dispensaries` - returns all the dispensaries
-* `GET api/dispensary/:id` -shows specific dispensary
+* `GET api/dispensary/:id` - shows specific dispensary
+* `POST /api/dispensaries` - adding a dispenary
 
-### `Products`
+### `products`
 * `GET /api/products` - shows all products
-* `GET /api/product/:id` -return a specific product 
+* `GET /api/product/:id` - return a specific product 
+* `POST /api/products` - adding products

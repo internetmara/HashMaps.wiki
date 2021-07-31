@@ -14,6 +14,6 @@
   * `DispensaryShow`
   
 ### Show Products
-* `products/:productId
+* `products/:productId`
   * `ProductShow`
 

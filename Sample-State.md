@@ -49,10 +49,8 @@
         name: "Half Ounce Jar Ice Cream Cake",
         brand: "Humboldt's Finest",
         price: 120.00,
-        strain: "Ice Cream Cake",
         category: "Flower",
-        quantity: "1/2 oz",
-        type: "Indica"
+        size: "1/2 oz",
       },
     2: {
         id: 2,
@@ -60,10 +58,8 @@
         name: "Sour Watermelon Fruit Chews - 100 mg THC",
         brand: "Smokiez Edibles",
         price: 16.00,
-        strain: "Blend",
         category: "Edibles",
-        quantity: "10 pieces per package",
-        type: "Hybrid"
+        size: "10 pieces per package",
       },
     3: {
         id: 3,
@@ -71,10 +67,8 @@
         name: "Sauce - Gelato 41",
         brand: "Alien Labs",
         price: 50.00,
-        strain: "Gelato 41",
         category: "Live Resin",
-        quantity: "1g",
-        type: "Indica"
+        size: "1g",
       }
     }
   },

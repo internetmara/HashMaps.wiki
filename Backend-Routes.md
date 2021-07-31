@@ -12,6 +12,12 @@
 * `POST /api/session` - logging in user, returns the current user 
 * `DELETE /api/session` - signing out a user
 
+### `orders`
+* `GET /api/orders/:id` - shows specific order
+* `POST /api/orders` - add an order
+* `PATCH /api/orders/:id` - edit an order
+* `DELETE /api/orders` - delete an order
+
 ### `dispensaries`
 * `GET /api/dispensaries` - returns all the dispensaries
 * `GET /api/dispensary/:id` - shows specific dispensary

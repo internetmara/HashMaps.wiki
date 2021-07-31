@@ -14,7 +14,7 @@
 
 ### `dispensaries`
 * `GET /api/dispensaries` - returns all the dispensaries
-* `GET api/dispensary/:id` - shows specific dispensary
+* `GET /api/dispensary/:id` - shows specific dispensary
 * `POST /api/dispensaries` - adding a dispenary
 
 ### `products`

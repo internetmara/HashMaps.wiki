@@ -1,3 +1,6 @@
+## HTML
+* `GET /` `StaticPagesController#root`
+
 ### Users
 * `POST /api/users` -signs up a new user/ returns information
 * `GET /api/user/:id` - returns the user's information 

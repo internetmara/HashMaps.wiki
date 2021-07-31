@@ -1,19 +1,30 @@
 * `/`
-  * `HomePage`
-
-### Sign Up 
-* `/Sign Up`
-  * `Sign Up Form`
+  * `Splash`
 
 ### Log In 
-* `/users/:userId`
-  * `ProfileComponent`
+* `/login`
+  * `SessionForm`
 
-### Show Dispensaries
-* `dispensaries/:dispensaryId`
+### Sign Up 
+* `/signup`
+  * `SessionForm`
+
+### Map
+* `/map`
+  * `MapComponent`
+
+### Dispensaries
+* `/dispensaries/`
+  * `DispensaryIndex`
+* `/dispensaries/:dispensaryId`
   * `DispensaryShow`
   
-### Show Products
-* `products/:productId`
+### Products
+* `/products`
+  * `ProductIndex`
+* `/products/:productId`
   * `ProductShow`
-
+  
+### Orders
+* `order/:orderId`
+  * `OrderComponent`

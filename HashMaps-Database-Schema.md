@@ -34,7 +34,7 @@
 | `user_id`     | integer   | not null, unique, foreign key |
 | `dispensary_id`     | integer   | not null, unique, foreign key |
 | `product_id`     | integer   | not null, unique, foreign key |
-| `purchase_num`     | string   | unique|
+| `purchase_num`     | string   | not null, unique|
 | `quantity`     | integer   | not null |
 | `created_at`  | datetime  | not null                  |
 | `updated_at`  | datetime  | not null                  |

@@ -16,10 +16,9 @@
 ### Dispensaries
 * `/dispensaries/`
   * `DispensaryIndex`
-* `/products`
-  * `ProductIndex`
 * `/dispensaries/:dispensaryId`
   * `DispensaryShow`
+  * `ProductIndex`
   
 ### Products
 * `/products/:productId`

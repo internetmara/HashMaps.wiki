@@ -16,12 +16,12 @@
 ### Dispensaries
 * `/dispensaries/`
   * `DispensaryIndex`
+* `/products`
+  * `ProductIndex`
 * `/dispensaries/:dispensaryId`
   * `DispensaryShow`
   
 ### Products
-* `/products`
-  * `ProductIndex`
 * `/products/:productId`
   * `ProductShow`
   
